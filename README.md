@@ -1,1 +1,1 @@
-# ST1_Assignment_2_Activiries
+# ST1_Assignment_2_Activities
